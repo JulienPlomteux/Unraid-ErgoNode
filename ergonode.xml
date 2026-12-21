@@ -26,7 +26,7 @@ the blog: https://ergoplatform.org/en/blog/2019_12_02_how_to_setup&#xD;
   <Category>Other:</Category>
   <WebUI>http://[IP]:[PORT:9053]/panel</WebUI>
   <TemplateURL/>
-  <Icon>https://ergoplatform.org/img/uploads/1762.png</Icon>
+  <Icon>https://raw.githubusercontent.com/JulienPlomteux/Unraid-ErgoNode/main/images/ergonode-icon.png</Icon>
   <ExtraParams> -e MAX_HEAP=3G  --restart unless-stopped</ExtraParams>
   <PostArgs> --mainnet -c /etc/myergo.conf</PostArgs>
   <CPUset/>
